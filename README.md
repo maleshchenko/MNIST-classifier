@@ -22,6 +22,6 @@ Training is intentionally not implemented. `DigitClassifier.train()` raises `Not
 ## Run
 
 ```bash
-python predict.py
+python predict.py  # saves prediction.png and exits
 python -m unittest -v test_digit_classifier.py
 ```
